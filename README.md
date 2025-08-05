@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hi, I'm Rahul Singh
 
-<!--
-**Rahulsingh1945/Rahulsingh1945** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Aspiring Data Analyst | Python Enthusiast | Excel & SQL Explorer  
+🔍 Passionate about turning data into insights and building smart solutions.
 
-Here are some ideas to get you started:
+## 🔧 Skills & Tools
+- anguages  :Python, SQL
+- Libraries : Pandas, NumPy, Matplotlib, Seaborn
+- Tools     : Excel, Jupyter Notebook, pgAdmin, Power BI, Git & GitHub
+- Learning  :  Machine Learning (Scikit-learn), GitHub Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 My GitHub Highlights
+- 📊 Sales Data Analysis Project
+- 🧼 Data Cleaning with Pandas
+- 🔍 Exploratory Data Analysis - Titanic Dataset
+- 🗃️ SQL Projects – Employee & Bookstore Data
+
+## 🗂️ Currently Working On:
+- Building real-world projects with Python & SQL
+- Learning GitHub best practices
+- Preparing for Data Analyst internships
+
+## 📫 Connect with me:
+- 💼 [LinkedIn](www.linkedin.com/in/rahul-singh-312543377)
+- 📬 Email: rahul1945singhrs@gmail.com
