@@ -4,7 +4,7 @@
 🔍 Passionate about turning data into insights and building smart solutions.
 
 ## 🔧 Skills & Tools
-- anguages  :Python, SQL
+- languages  :Python, SQL
 - Libraries : Pandas, NumPy, Matplotlib, Seaborn
 - Tools     : Excel, Jupyter Notebook, pgAdmin, Power BI, Git & GitHub
 - Learning  :  Machine Learning (Scikit-learn), GitHub Projects
@@ -21,5 +21,5 @@
 - Preparing for Data Analyst internships
 
 ## 📫 Connect with me:
-- 💼 [LinkedIn](www.linkedin.com/in/rahul-singh-312543377)
+- 💼 [[LinkedIn](www.linkedin.com/in/rahul-singh-312543377)](https://www.linkedin.com/in/rahul-singh1945/)
 - 📬 Email: rahul1945singhrs@gmail.com
