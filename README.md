@@ -21,5 +21,5 @@
 - Preparing for Data Analyst internships
 
 ## 📫 Connect with me:
-- 💼 [[LinkedIn](www.linkedin.com/in/rahul-singh-312543377)](https://www.linkedin.com/in/rahul-singh1945/)
+- 💼 www.linkedin.com/in/rahul-singh1945
 - 📬 Email: rahul1945singhrs@gmail.com
